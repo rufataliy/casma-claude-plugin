@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "casma": {
+      "type": "http",
+      "url": "https://casmadigital.com/mcp"
+    }
+  }
+}

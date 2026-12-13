@@ -1,0 +1,20 @@
+{
+  "name": "casma",
+  "version": "0.1.0",
+  "description": "Purchase orders from email to draft quotes in QuickBooks Online or Odoo. Claude asks you what Casma isn't sure about; Casma never confirms an order, sends to a buyer, or touches money.",
+  "author": {
+    "name": "Casma",
+    "url": "https://casmadigital.com"
+  },
+  "homepage": "https://casmadigital.com/help/using-casma-with-claude",
+  "keywords": [
+    "purchase orders",
+    "order entry",
+    "quickbooks",
+    "odoo",
+    "distributors"
+  ],
+  "privacyPolicyUrl": "https://casmadigital.com/privacy",
+  "license": "MIT",
+  "repository": "https://github.com/rufataliy/casma-claude-plugin"
+}

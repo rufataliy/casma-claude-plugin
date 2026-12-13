@@ -1,0 +1,16 @@
+{
+  "name": "casma",
+  "description": "Casma: purchase orders from email to draft quotes in QuickBooks Online or Odoo.",
+  "owner": {
+    "name": "Casma",
+    "url": "https://casmadigital.com"
+  },
+  "plugins": [
+    {
+      "name": "casma",
+      "source": "./casma",
+      "description": "Purchase orders from email to draft quotes in QuickBooks Online or Odoo. Claude asks you what Casma isn't sure about.",
+      "version": "0.1.0"
+    }
+  ]
+}
